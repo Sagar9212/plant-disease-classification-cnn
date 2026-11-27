@@ -1,0 +1,25 @@
+{
+    "dataset": "PlantVillage RGB / color",
+    "valid_images": 54305,
+    "class_count": 38,
+    "corrupt_images": 0,
+    "unexpected_files": 0,
+    "largest_class": {
+        "name": "Orange___Haunglongbing_(Citrus_greening)",
+        "count": 5507
+    },
+    "smallest_class": {
+        "name": "Potato___healthy",
+        "count": 152
+    },
+    "largest_to_smallest_ratio": 36.23,
+    "image_modes": {
+        "RGB": 54304,
+        "RGBA": 1
+    },
+    "image_formats": {
+        "JPEG": 54304,
+        "PNG": 1
+    },
+    "unique_dimensions": 1
+}

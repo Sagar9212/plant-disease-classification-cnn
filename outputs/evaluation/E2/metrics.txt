@@ -1,0 +1,13 @@
+E2 TEST RESULTS
+============================================================
+
+Checkpoint epoch       : 44
+Validation accuracy    : 98.66%
+Parameters             : 2,571,578
+Test images            : 5,429
+
+Test accuracy          : 98.49%
+Macro precision        : 97.93%
+Macro recall           : 97.79%
+Macro F1               : 97.84%
+Weighted F1            : 98.49%

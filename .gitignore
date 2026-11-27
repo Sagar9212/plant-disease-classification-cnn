@@ -1,0 +1,43 @@
+# Python virtual environments
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# IDE
+.vscode/
+.idea/
+
+# Raw dataset - downloaded separately
+data/raw/
+
+# Temporary / generated files
+*.tmp
+*.log
+*.zip
+*.7z
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Python tooling
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Training checkpoints
+# Keep only the final E2 best model in the repository.
+outputs/experiments/*/latest.pt
+outputs/experiments/E0/*.pt
+outputs/experiments/E1/*.pt
+outputs/experiments/E3/*.pt
+outputs/experiments/E4/*.pt
+
+# Large regeneratable metadata
+outputs/logs/image_metadata.csv
