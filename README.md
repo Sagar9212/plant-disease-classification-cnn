@@ -280,8 +280,8 @@ Crop_Disease/
 ### 1. Clone the repository
 
 ```bash
-git clone <repository-url>
-cd Crop_Disease
+git clone https://github.com/Sagar9212/plant-disease-classification-cnn.git
+cd plant-disease-classification-cnn
 ```
 
 ### 2. Create a virtual environment
